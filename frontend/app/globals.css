@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.prose-study > * + * {
+  margin-top: 0.75em;
+}
+
+.prose-study h1,
+.prose-study h2,
+.prose-study h3,
+.prose-study h4 {
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 1.25em;
+}
+
+.prose-study h1 {
+  font-size: 1.25rem;
+}
+
+.prose-study h2 {
+  font-size: 1.125rem;
+}
+
+.prose-study h3,
+.prose-study h4 {
+  font-size: 1rem;
+}
+
+.prose-study ul,
+.prose-study ol {
+  padding-left: 1.5em;
+}
+
+.prose-study ul {
+  list-style: disc;
+}
+
+.prose-study ol {
+  list-style: decimal;
+}
+
+.prose-study li + li {
+  margin-top: 0.25em;
+}
+
+.prose-study strong {
+  font-weight: 600;
+}
+
+.prose-study a {
+  color: #4f46e5;
+  text-decoration: underline;
+}
+
+.prose-study code {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.85em;
+  background: color-mix(in srgb, var(--foreground) 8%, transparent);
+  padding: 0.1em 0.35em;
+  border-radius: 0.25rem;
+}
+
+.prose-study pre {
+  background: color-mix(in srgb, var(--foreground) 6%, transparent);
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+}
+
+.prose-study pre code {
+  background: none;
+  padding: 0;
+}
+
+.prose-study blockquote {
+  border-left: 3px solid color-mix(in srgb, var(--foreground) 20%, transparent);
+  padding-left: 1em;
+  opacity: 0.85;
+}
+
+.prose-study hr {
+  border-color: color-mix(in srgb, var(--foreground) 15%, transparent);
+}
+
+.prose-study table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875em;
+}
+
+.prose-study th,
+.prose-study td {
+  border: 1px solid color-mix(in srgb, var(--foreground) 15%, transparent);
+  padding: 0.4em 0.6em;
+  text-align: left;
+}
